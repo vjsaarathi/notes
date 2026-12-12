@@ -3,6 +3,7 @@ tags:
   - azure
   - cloud
   - azure-900
+  - public-cloud
 ---
 
 ### public cloud 

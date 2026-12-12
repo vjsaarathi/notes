@@ -3,6 +3,9 @@ tags:
   - dsa
   - interview
   - bit-manipulation
+  - computer-science
+  - snippets
+  - java
 ---
 
 # Java Bit Manipulation

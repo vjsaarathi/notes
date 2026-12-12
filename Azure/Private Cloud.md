@@ -1,3 +1,9 @@
+---
+tags:
+  - azure
+  - cloud
+  - private-cloud
+---
 ### Private Cloud
 + you own the data center that hosts the environment
 + provide self service access to compute resources to users in your organization 

@@ -1,5 +1,10 @@
 ---
-tags: [ddia, replication, consistency, availability]
+tags:
+  - ddia
+  - replication
+  - consistency
+  - availability
+  - distributed-systems
 source-chapter: 5
 aliases:
   - 'Replication'

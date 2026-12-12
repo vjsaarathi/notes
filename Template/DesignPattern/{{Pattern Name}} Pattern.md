@@ -1,8 +1,10 @@
 ---
 tags:
   - design-pattern
-  - oo-programming
   - java
+  - oo-programming
+  - template
+  - pattern-template
 ---
 # {{Pattern Name}} Pattern
 ## Intent

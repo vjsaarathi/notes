@@ -4,6 +4,7 @@ tags:
   - deployment-model
   - azure
   - azure-900
+  - cloud-deployment-model
 ---
 + defines
 	+ where the data is stored

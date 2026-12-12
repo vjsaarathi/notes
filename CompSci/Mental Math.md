@@ -3,6 +3,8 @@ tags:
   - dsa
   - interview
   - bit-manipulation
+  - computer-science
+  - mental-math
 ---
 
 # Mental Math

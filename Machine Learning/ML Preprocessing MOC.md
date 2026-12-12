@@ -1,5 +1,9 @@
 ---
-tags: [ml, moc]
+tags:
+  - ml
+  - moc
+  - machine-learning
+  - ml-preprocessing-moc
 ---
 
 # ML Preprocessing — Map of Content

@@ -1,3 +1,8 @@
+---
+tags:
+  - computer-science
+  - powers-of-2
+---
 | Bit line | Exponent | Bit weight | Max Decimal |
 |-|-|-|-|
 | 1 | $2^0$ | 1 | 1 |

@@ -1,5 +1,11 @@
 ---
-tags: [ddia, serialization, schemas, compatibility]
+tags:
+  - ddia
+  - serialization
+  - schemas
+  - compatibility
+  - distributed-systems
+  - encoding-and-evolution
 source-chapter: 4
 aliases:
   - 'Encoding and Evolution'

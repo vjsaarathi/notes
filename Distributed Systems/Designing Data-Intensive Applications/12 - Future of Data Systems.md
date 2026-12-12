@@ -1,5 +1,11 @@
 ---
-tags: [ddia, data-integration, derived-data, correctness]
+tags:
+  - ddia
+  - data-integration
+  - derived-data
+  - correctness
+  - distributed-systems
+  - future-of-data-systems
 source-chapter: 12
 aliases:
   - 'Future of Data Systems'

@@ -1,5 +1,10 @@
 ---
-tags: [ml, preprocessing, encoding]
+tags:
+  - ml
+  - preprocessing
+  - encoding
+  - machine-learning
+  - encoding-categorical-variables
 ---
 
 # Encoding Categorical Variables

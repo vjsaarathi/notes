@@ -1,5 +1,9 @@
 ---
-tags: [ml, preprocessing]
+tags:
+  - ml
+  - preprocessing
+  - machine-learning
+  - train-validation-test-split
 ---
 
 # Train / Validation / Test Split

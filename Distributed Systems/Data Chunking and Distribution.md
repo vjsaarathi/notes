@@ -7,6 +7,7 @@ tags:
   - storage
   - performance
   - data-locality
+  - data-chunking-and-distribution
 ---
 
 ## The Core Problem

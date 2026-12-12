@@ -2,6 +2,9 @@
 tags:
   - dsa
   - graph
+  - data-structures
+  - graphs
+  - traversal
 ---
 # Depth first search
 for any given graph be it directed or undirected the depth first search has the same effect

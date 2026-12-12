@@ -1,5 +1,9 @@
 ---
-tags: [ml, preprocessing]
+tags:
+  - ml
+  - preprocessing
+  - machine-learning
+  - what-is-ml-preprocessing
 ---
 
 # What is ML Preprocessing?

@@ -1,5 +1,11 @@
 ---
-tags: [ddia, exercises, study-plan, interview-prep]
+tags:
+  - ddia
+  - exercises
+  - study-plan
+  - interview-prep
+  - distributed-systems
+  - study-plan-and-design-exercises
 ---
 # Study Plan and Design Exercises
 

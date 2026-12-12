@@ -1,5 +1,11 @@
 ---
-tags: [ddia, partial-failure, networks, clocks]
+tags:
+  - ddia
+  - partial-failure
+  - networks
+  - clocks
+  - distributed-systems
+  - the-trouble-with-distributed-systems
 source-chapter: 8
 aliases:
   - 'The Trouble with Distributed Systems'

@@ -3,6 +3,7 @@ tags:
   - dsa
   - interview
   - bit-manipulation
+  - computer-science
 ---
 ## Concepts
 

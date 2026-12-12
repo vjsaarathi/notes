@@ -1,5 +1,9 @@
 ---
-tags: [ml, preprocessing]
+tags:
+  - ml
+  - preprocessing
+  - machine-learning
+  - raw-data
 ---
 
 # Raw Data

@@ -1,5 +1,11 @@
 ---
-tags: [ddia, deep-dive, replication, quorums]
+tags:
+  - ddia
+  - deep-dive
+  - replication
+  - quorums
+  - distributed-systems
+  - deep-dive-replication-and-quorums
 aliases: [Replication and Quorums]
 ---
 # Deep Dive: Replication and Quorums

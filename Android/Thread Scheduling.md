@@ -1,3 +1,8 @@
+---
+tags:
+  - android
+  - thread-scheduling
+---
 # Thread Scheduling
 
 ## Nice Values

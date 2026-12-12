@@ -3,6 +3,7 @@ tags:
   - cloud
   - azure
   - azure-900
+  - compute-and-serverless-and-storage
 ---
 # Cloud Computation
 - Cloud is like _**electricity**_

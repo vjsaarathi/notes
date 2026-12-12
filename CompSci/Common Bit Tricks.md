@@ -3,6 +3,8 @@ tags:
   - dsa
   - interview
   - bit-manipulation
+  - computer-science
+  - common-bit-tricks
 ---
 
 # Common Bit Tricks

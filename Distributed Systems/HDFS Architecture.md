@@ -1,3 +1,8 @@
+---
+tags:
+  - distributed-systems
+  - hdfs-architecture
+---
 # HDFS Architecture
 
 #hdfs #hadoop #distributed-systems #architecture #namenode #datanode #file-systems #big-data

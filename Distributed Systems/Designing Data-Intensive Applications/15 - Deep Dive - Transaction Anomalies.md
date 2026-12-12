@@ -1,5 +1,11 @@
 ---
-tags: [ddia, deep-dive, transactions, isolation]
+tags:
+  - ddia
+  - deep-dive
+  - transactions
+  - isolation
+  - distributed-systems
+  - deep-dive-transaction-anomalies
 aliases: [Transaction Anomalies]
 ---
 # Deep Dive: Transaction Anomalies

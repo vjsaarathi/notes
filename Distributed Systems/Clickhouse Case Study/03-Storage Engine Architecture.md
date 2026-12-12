@@ -6,6 +6,9 @@ tags:
   - parts
   - sparse-index
   - background-merges
+  - distributed-systems
+  - clickhouse-case-study
+  - storage-engine-architecture
 ---
 
 ## Physical Data Organization

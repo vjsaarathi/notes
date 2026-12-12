@@ -1,5 +1,11 @@
 ---
-tags: [ddia, storage-engines, indexes, analytics]
+tags:
+  - ddia
+  - storage-engines
+  - indexes
+  - analytics
+  - distributed-systems
+  - storage-and-retrieval
 source-chapter: 3
 aliases:
   - 'Storage and Retrieval'

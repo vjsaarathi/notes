@@ -1,5 +1,10 @@
 ---
-tags: [ml, preprocessing, data-cleaning]
+tags:
+  - ml
+  - preprocessing
+  - data-cleaning
+  - machine-learning
+  - inconsistent-labels
 ---
 
 # Inconsistent Labels

@@ -1,5 +1,9 @@
 ---
-tags: [ml, preprocessing]
+tags:
+  - ml
+  - preprocessing
+  - machine-learning
+  - preprocessing-pipeline-correct-order
 ---
 
 # Preprocessing Pipeline — Correct Order

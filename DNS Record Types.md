@@ -5,6 +5,8 @@ tags:
   - resource-records
   - dns-structure
   - transport-layer
+  - notes
+  - dns-record-types
 ---
 
 # DNS Record Types

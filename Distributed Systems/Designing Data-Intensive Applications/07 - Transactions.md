@@ -1,5 +1,10 @@
 ---
-tags: [ddia, transactions, isolation, acid]
+tags:
+  - ddia
+  - transactions
+  - isolation
+  - acid
+  - distributed-systems
 source-chapter: 7
 aliases:
   - 'Transactions'

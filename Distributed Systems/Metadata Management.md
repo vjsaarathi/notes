@@ -8,6 +8,7 @@ tags:
   - hdfs
   - data-chunking
   - scalability
+  - metadata-management
 ---
 
 ## The Central Challenge

@@ -1,5 +1,10 @@
 ---
-tags: [ddia, glossary, reference]
+tags:
+  - ddia
+  - glossary
+  - reference
+  - distributed-systems
+  - glossary-and-concept-index
 ---
 # Glossary and Concept Index
 

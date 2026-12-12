@@ -1,6 +1,11 @@
 ---
 title: Designing Data-Intensive Applications - Start Here
-tags: [distributed-systems, databases, study-guide, ddia]
+tags:
+  - distributed-systems
+  - databases
+  - study-guide
+  - ddia
+  - start-here
 source: Martin Kleppmann, Designing Data-Intensive Applications, 1st ed. (2017)
 ---
 # Designing Data-Intensive Applications: Start Here

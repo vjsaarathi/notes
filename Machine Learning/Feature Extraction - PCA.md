@@ -1,5 +1,10 @@
 ---
-tags: [ml, preprocessing, feature-engineering]
+tags:
+  - ml
+  - preprocessing
+  - feature-engineering
+  - machine-learning
+  - feature-extraction-pca
 ---
 
 # Feature Extraction — PCA

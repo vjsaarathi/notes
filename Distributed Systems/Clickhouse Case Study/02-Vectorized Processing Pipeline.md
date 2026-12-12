@@ -5,6 +5,9 @@ tags:
   - query-execution
   - performance
   - block-processing
+  - distributed-systems
+  - clickhouse-case-study
+  - vectorized-processing-pipeline
 ---
 
 ## The Vectorization Breakthrough

@@ -1,3 +1,10 @@
+---
+tags:
+  - data-structures
+  - dsa
+  - trees
+  - breadth-first-search
+---
 # Breadth-First Search
 
 In Breadth-First Search, an algorithm starts at the root of the tree again but it explores neighbor nodes first, before moving to the next-level neighbors.

@@ -1,5 +1,10 @@
 ---
-tags: [ml, preprocessing, scaling]
+tags:
+  - ml
+  - preprocessing
+  - scaling
+  - machine-learning
+  - scaling-numeric-features
 ---
 
 # Scaling Numeric Features

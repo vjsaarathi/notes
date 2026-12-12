@@ -1,5 +1,11 @@
 ---
-tags: [ddia, further-reading, references, study-material]
+tags:
+  - ddia
+  - further-reading
+  - references
+  - study-material
+  - distributed-systems
+  - further-study-and-references
 aliases: [DDIA Further Study]
 ---
 # Further Study and References

@@ -1,3 +1,8 @@
+---
+tags:
+  - computer-science
+  - hash-functions
+---
 # Hash Functions
 
 Typically a hash function is _locality insensitive_, which means that a small change to the input results in a very large change to the output - you can't predict an output from a previous output and use it to work out if you're close to guessing a password.

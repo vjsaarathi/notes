@@ -1,3 +1,8 @@
+---
+tags:
+  - android
+  - activity-architecture
+---
 # Activity Architecture
 
 When an application starts for the first time, the `AcitivtyManagerService` creates a special kind of window token (see [[Architecture Overview#Binder IPC]]) called an application window token. This uniquely identifies the application's top-level container window.

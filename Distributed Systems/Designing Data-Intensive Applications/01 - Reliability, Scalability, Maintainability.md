@@ -1,5 +1,11 @@
 ---
-tags: [ddia, reliability, scalability, maintainability]
+tags:
+  - ddia
+  - reliability
+  - scalability
+  - maintainability
+  - distributed-systems
+  - reliability-scalability-maintainability
 source-chapter: 1
 aliases:
   - 'Reliability, Scalability, Maintainability'

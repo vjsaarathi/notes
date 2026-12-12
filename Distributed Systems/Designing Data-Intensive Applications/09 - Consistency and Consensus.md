@@ -1,5 +1,11 @@
 ---
-tags: [ddia, consistency, linearizability, consensus]
+tags:
+  - ddia
+  - consistency
+  - linearizability
+  - consensus
+  - distributed-systems
+  - consistency-and-consensus
 source-chapter: 9
 aliases:
   - 'Consistency and Consensus'

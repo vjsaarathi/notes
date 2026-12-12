@@ -1,6 +1,10 @@
 ---
 tags:
   - algorithm
+  - algorithms
+  - dsa
+  - topics
+  - merge-sort
 ---
 
 # Merge Sort

@@ -4,6 +4,8 @@ tags:
   - transport-layer
   - udp-tcp
   - packet-structure
+  - notes
+  - network-protocol-stack
 ---
 
 ## DNS Network Stack Overview

@@ -1,3 +1,8 @@
+---
+tags:
+  - computer-science
+  - bitwise-operations
+---
 [Bithacks](https://graphics.stanford.edu/~seander/bithacks.html) is a great resource.
 
 # Left Shift

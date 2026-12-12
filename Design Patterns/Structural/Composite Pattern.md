@@ -3,6 +3,8 @@ tags:
   - design-pattern
   - oo-programming
   - java
+  - structural
+  - composite-pattern
 ---
 # Composite Pattern
 
@@ -493,3 +495,5 @@ Answer:
 - *Head First Design Patterns*
 - *Pattern-Oriented Software Architecture, Volume 1*
 - Refactoring.guru - Composite Pattern
+
+**Repository example:** [composite](https://github.com/iluwatar/java-design-patterns/tree/master/composite).

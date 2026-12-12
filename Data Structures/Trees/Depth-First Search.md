@@ -1,3 +1,10 @@
+---
+tags:
+  - data-structures
+  - dsa
+  - trees
+  - depth-first-search
+---
 # Depth-First Search
 In a Depth-First Search, an algorithm starts are the root of the tree and then explores as far along as possible before backtracking.
 

@@ -3,6 +3,8 @@ tags:
   - dsa
   - interview
   - bit-manipulation
+  - computer-science
+  - interview-patterns
 ---
 # Interview Patterns
 

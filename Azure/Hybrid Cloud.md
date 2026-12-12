@@ -3,6 +3,7 @@ tags:
   - azure
   - azure-900
   - cloud
+  - hybrid-cloud
 ---
 
 ## Hybrid Cloud

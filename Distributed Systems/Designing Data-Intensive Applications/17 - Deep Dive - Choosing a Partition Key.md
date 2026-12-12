@@ -1,5 +1,11 @@
 ---
-tags: [ddia, deep-dive, partitioning, sharding]
+tags:
+  - ddia
+  - deep-dive
+  - partitioning
+  - sharding
+  - distributed-systems
+  - deep-dive-choosing-a-partition-key
 aliases: [Choosing a Partition Key]
 ---
 # Deep Dive: Choosing a Partition Key

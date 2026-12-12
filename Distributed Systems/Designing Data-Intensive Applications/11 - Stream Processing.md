@@ -1,5 +1,10 @@
 ---
-tags: [ddia, stream-processing, event-streams, messaging]
+tags:
+  - ddia
+  - stream-processing
+  - event-streams
+  - messaging
+  - distributed-systems
 source-chapter: 11
 aliases:
   - 'Stream Processing'

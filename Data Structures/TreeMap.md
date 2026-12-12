@@ -1,3 +1,9 @@
+---
+tags:
+  - data-structures
+  - dsa
+  - treemap
+---
 # TreeMap
 
 The `TreeMap` interface in Java is used to implement `Map`. The `Map` is sorted according to the natural ordering of its keys, or by a `Comparator` implementation.

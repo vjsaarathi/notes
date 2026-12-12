@@ -1,5 +1,11 @@
 ---
-tags: [ddia, data-models, databases, query-languages]
+tags:
+  - ddia
+  - data-models
+  - databases
+  - query-languages
+  - distributed-systems
+  - data-models-and-query-languages
 source-chapter: 2
 aliases:
   - 'Data Models and Query Languages'

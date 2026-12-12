@@ -2,6 +2,8 @@
 tags:
   - basics
   - architecture
+  - ipc
+  - synchronization-mechanisms
 ---
 ## Definition
 

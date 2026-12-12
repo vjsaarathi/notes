@@ -6,6 +6,8 @@ tags:
   - cryptographic-validation
   - trust-chain
   - dns-records
+  - notes
+  - dns-security-dnssec
 ---
 
 # DNS Security (DNSSEC)

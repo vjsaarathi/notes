@@ -1,5 +1,10 @@
 ---
-tags: [ddia, batch-processing, mapreduce, data-pipelines]
+tags:
+  - ddia
+  - batch-processing
+  - mapreduce
+  - data-pipelines
+  - distributed-systems
 source-chapter: 10
 aliases:
   - 'Batch Processing'

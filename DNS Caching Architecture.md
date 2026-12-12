@@ -5,6 +5,8 @@ tags:
   - performance-optimization
   - cache-hierarchy
   - ttl-management
+  - notes
+  - dns-caching-architecture
 ---
 
 # DNS Caching Architecture

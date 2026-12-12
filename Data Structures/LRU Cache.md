@@ -1,3 +1,9 @@
+---
+tags:
+  - data-structures
+  - dsa
+  - lru-cache
+---
 # LRU Cache
 
 A Least Recently Used Cache is typically implemented with a Doubly-Linked List and a Map:

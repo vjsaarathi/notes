@@ -3,6 +3,8 @@ tags:
   - basics
   - system-design
   - architecture
+  - concepts
+  - client-server-architecture
 ---
 * the simplest and most used of all the architectures in the world
 * simplest yet the most powerful 

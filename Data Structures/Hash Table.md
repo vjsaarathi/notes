@@ -1,3 +1,9 @@
+---
+tags:
+  - data-structures
+  - dsa
+  - hash-table
+---
 # Hash Table
 
 A hash table is generally made of an [[Array]] of [[Linked List]] and a hash code function - this hashcode function is used to compute the position in the Array via modulo.

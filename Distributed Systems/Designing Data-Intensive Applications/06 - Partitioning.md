@@ -1,5 +1,10 @@
 ---
-tags: [ddia, partitioning, sharding, scalability]
+tags:
+  - ddia
+  - partitioning
+  - sharding
+  - scalability
+  - distributed-systems
 source-chapter: 6
 aliases:
   - 'Partitioning'
