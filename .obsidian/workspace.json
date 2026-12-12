@@ -8,45 +8,31 @@
         "type": "tabs",
         "children": [
           {
-            "id": "0319e4434b5e9e7c",
+            "id": "8c88d0522e3152b6",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CompSci/Bit Manipulation.md",
+                "file": "Design Patterns/Repository Catalog.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Bit Manipulation"
+              "title": "Repository Catalog"
             }
           },
           {
-            "id": "6ce5eab44b810ab4",
+            "id": "0dae1aa96b9d32bd",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CompSci/Bit Manipulation.md",
+                "file": "Design Patterns/UI/Bloc.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Bit Manipulation"
-            }
-          },
-          {
-            "id": "3ee75d58e3cab9f6",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "CompSci/snippets/Java.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Java"
+              "title": "Bloc"
             }
           }
         ],
@@ -70,7 +56,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -195,7 +183,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -209,43 +198,43 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "6ce5eab44b810ab4",
+  "active": "0dae1aa96b9d32bd",
   "lastOpenFiles": [
-    "CompSci/Binary Numbers.md",
-    "CompSci/Bit Manipulation.md",
-    "CompSci/Practice Problems.md",
-    "CompSci/snippets/Java.md",
-    "CompSci/Bitwise operations.md",
-    "CompSci/BitWise Operators.md",
-    "CompSci/Mental Math.md",
-    "CompSci/Interview Patterns.md",
-    "CompSci/Common Bit Tricks.md",
+    "Network/End-to-End Encryption in Chat.md",
+    "Design Patterns/Repository Catalog.md",
+    "Design Patterns/Concurrency/Balking.md",
+    "Design Patterns/Concurrency/Backpressure.md",
+    "Design Patterns/Microservices/Backends for Frontends.md",
+    "Design Patterns/Concurrency/Async Method Invocation.md",
+    "Design Patterns/Testing/Arrange Act Assert.md",
+    "Design Patterns/Distributed Systems/Ambassador.md",
     "Design Patterns/Structural/Adapter pattern.md",
-    "01 - Binary Numbers.md",
-    "Data Structures/Graphs/Traversal.md",
-    "CompSci/index.md~",
-    "CompSci/Binary Numbers.md~",
-    "CompSci/Common Bit Tricks.md~",
-    "CompSci/Practice Problems.md~",
-    "CompSci/Mental Math.md~",
-    "CompSci/snippets/Java.md~",
-    "CompSci/snippets",
-    "CompSci/Interview Patterns.md~",
-    "CompSci/BitWise Operators.md~",
-    "Data Structures/Graphs/Graph Representations.md",
-    "Design Patterns/Introduction to Design Patterns.md",
-    "Data Structures/Graphs/Adjacency List.md",
-    "Machine Learning/ML Preprocessing MOC.md",
-    "Machine Learning/What is ML Preprocessing.md",
-    "Machine Learning/Outliers.md",
-    "Machine Learning/Missing Values.md",
-    "Machine Learning/Raw Data.md",
-    "Machine Learning/Data Leakage.md",
-    "Design Patterns/Structural/Composite Pattern.md",
-    "Machine Learning/Train Validation Test Split.md",
-    "Machine Learning/Scaling Numeric Features.md",
-    "Machine Learning/Preprocessing Pipeline - Correct Order.md",
-    "Machine Learning/Inconsistent Labels.md",
-    "Machine Learning/Untitled"
+    "Design Patterns/Behavioral/Acyclic Visitor.md",
+    "Design Patterns/Concurrency/Actor Model.md",
+    "Design Patterns/Concurrency/Active Object.md",
+    "Design Patterns/Creational/Abstract Factory.md",
+    "Design Patterns/Enterprise/Abstract Document.md",
+    "Behavioural/Behavioural Interview Notes.md",
+    "Design Patterns/GoF Patterns - Beginner Workbook.md",
+    "Java/E2EChatDemo/README.md",
+    "Java/E2EChatDemo/ChatRoom.java",
+    "Java/E2EChatDemo",
+    "Design Patterns/Architecture/Anti Corruption Layer.md",
+    "Untitled 1.base",
+    "Untitled.base",
+    "Design Patterns/Messaging/Data Bus.md",
+    "Design Patterns/API Design/Partial Response.md",
+    "Design Patterns/API Design/Fluent Interface.md",
+    "Design Patterns/API Design/Collecting Parameter.md",
+    "Design Patterns/API Design/Execute Around.md",
+    "Design Patterns/Concurrency/Producer Consumer.md",
+    "Design Patterns/Concurrency/Poison Pill.md",
+    "Design Patterns/Resilience/Queue Based Load Leveling.md",
+    "Design Patterns/Integration",
+    "Design Patterns/Business Rules",
+    "Design Patterns/Internationalization",
+    "Design Patterns/Virtual Machines",
+    "Design Patterns/UI",
+    "Design Patterns/Performance"
   ]
 }
