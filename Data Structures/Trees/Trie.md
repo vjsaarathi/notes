@@ -1,3 +1,10 @@
+---
+tags:
+  - data-structures
+  - dsa
+  - trees
+  - trie
+---
 # Trie
 ## Insertion $O(m)$
 We insert a key by starting at the root and searching for a link which corresponds to the first character:

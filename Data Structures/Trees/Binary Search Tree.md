@@ -1,3 +1,10 @@
+---
+tags:
+  - data-structures
+  - dsa
+  - trees
+  - binary-search-tree
+---
 # Binary Search Trees
 
 A binary search tree is a Tree data structure where:

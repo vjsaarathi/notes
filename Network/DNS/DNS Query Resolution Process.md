@@ -4,6 +4,8 @@ tags:
   - query-resolution
   - recursive-resolution
   - authoritative-servers
+  - networking
+  - dns-query-resolution-process
 ---
 
 ## Full Resolution Path (Cache Miss Scenario)

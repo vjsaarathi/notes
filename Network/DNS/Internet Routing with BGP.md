@@ -5,6 +5,9 @@ tags:
   - routing-tables
   - network-prefixes
   - autonomous-systems
+  - networking
+  - dns
+  - internet-routing-with-bgp
 ---
 ## Routing Scale Problem
 

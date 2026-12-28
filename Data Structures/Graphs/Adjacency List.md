@@ -1,3 +1,10 @@
+---
+tags:
+  - data-structures
+  - dsa
+  - graphs
+  - adjacency-list
+---
 # Adjacency List
 Example input:
 ```javascript

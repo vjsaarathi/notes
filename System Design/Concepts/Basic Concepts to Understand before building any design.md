@@ -3,6 +3,8 @@ tags:
   - basics
   - system-design
   - introduction
+  - concepts
+  - basic-concepts-to-understand-before-building-any-design
 ---
 ## Concepts to know
 1. [[client-server architecture]]

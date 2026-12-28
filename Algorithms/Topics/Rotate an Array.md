@@ -2,6 +2,10 @@
 tags:
   - algorithm
   - arrays
+  - algorithms
+  - dsa
+  - topics
+  - rotate-an-array
 ---
 
 # Rotate an Array

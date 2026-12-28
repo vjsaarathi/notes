@@ -1,3 +1,10 @@
+---
+tags:
+  - data-structures
+  - dsa
+  - trees
+  - red-black-tree
+---
 # Red-Black Tree
 
 A red-black tree is a self-balancing [[Binary Search Tree]] where each node has an extra bit - this bit is interpreted as red or black. These colours are then used to ensure that the tree remains balanced during insertions or deletions.

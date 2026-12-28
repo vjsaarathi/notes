@@ -6,6 +6,8 @@ tags:
   - cluster-management
   - distributed-queries
   - two-phase-aggregation
+  - clickhouse-case-study
+  - distributed-architecture
 ---
 
 ## Why Distribute ClickHouse?

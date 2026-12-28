@@ -6,6 +6,8 @@ tags:
   - large-aggregations
   - memory-optimization
   - cache-management
+  - distributed-systems
+  - clickhouse-case-study
 ---
 
 ## Why Memory Management Matters in ClickHouse

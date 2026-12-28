@@ -3,6 +3,8 @@ tags:
   - basics
   - architecture
   - design-decisions
+  - ipc
+  - ipc-mechanisms
 ---
 # IPC Mechanisms
 

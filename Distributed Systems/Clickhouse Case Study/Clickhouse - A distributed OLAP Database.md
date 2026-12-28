@@ -4,6 +4,9 @@ tags:
   - personal-documentation
   - analytical-database
   - reference
+  - distributed-systems
+  - clickhouse-case-study
+  - clickhouse-a-distributed-olap-database
 ---
 
 ## My ClickHouse Knowledge Base

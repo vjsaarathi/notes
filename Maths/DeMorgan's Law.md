@@ -1,3 +1,8 @@
+---
+tags:
+  - mathematics
+  - demorgan-s-law
+---
 # Law
 -   the negation of a disjunction is the conjunction of the negations
 -   the negation of a conjunction is the disjunction of the negations

@@ -1,3 +1,8 @@
+---
+tags:
+  - android
+  - architecture-overview
+---
 # Architecture Overview
 
 Android is made up of several layers:

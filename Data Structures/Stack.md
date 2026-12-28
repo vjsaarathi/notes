@@ -1,3 +1,9 @@
+---
+tags:
+  - data-structures
+  - dsa
+  - stack
+---
 # Stacks
 
 Supports two operations - `push` to add an item and `pop` to remove.

@@ -6,6 +6,7 @@ tags:
   - complete-guide
   - file-systems
   - big-data
+  - distributed-systems-hdfs-complete-study-notes
 ---
 
 ## Table of Contents

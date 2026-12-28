@@ -1,3 +1,9 @@
+---
+tags:
+  - algorithms
+  - complexity
+  - algorithmic-complexity-and-big-o-notation
+---
 # Big O Notation
 
 $O(1)$ - Constant time

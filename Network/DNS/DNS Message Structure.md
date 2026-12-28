@@ -3,6 +3,8 @@ tags:
   - dns
   - packet-structure
   - binary-format
+  - networking
+  - dns-message-structure
 ---
 ## Binary Message Format
 

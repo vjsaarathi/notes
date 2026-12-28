@@ -1,3 +1,10 @@
+---
+tags:
+  - data-structures
+  - dsa
+  - graphs
+  - graph-representations
+---
 # Representations
 
 A graph is similar to a tree, but it has **no root node**. This distinction means it can be used to model all sorts of different types of data - social networks, for example.

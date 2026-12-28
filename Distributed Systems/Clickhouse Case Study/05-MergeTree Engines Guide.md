@@ -6,6 +6,9 @@ tags:
   - collapsing-mergetree
   - aggregating-mergetree
   - engine-selection
+  - distributed-systems
+  - clickhouse-case-study
+  - mergetree-engines-guide
 ---
 
 ## Engine Selection Strategy

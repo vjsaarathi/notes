@@ -1,3 +1,8 @@
+---
+tags:
+  - mathematics
+  - sets
+---
 A set is just a collection of items.
 
 # Subset

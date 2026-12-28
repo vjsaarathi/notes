@@ -7,6 +7,7 @@ tags:
   - availability
   - hdfs
   - failure-handling
+  - fault-tolerance-and-replication
 ---
 
 ## The Fundamental Problem

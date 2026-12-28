@@ -3,6 +3,7 @@ tags:
   - azure-900
   - azure
   - basics
+  - cloud
 ---
 ### Cloud basics
 #### what's cloud

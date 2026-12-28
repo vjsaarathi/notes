@@ -1,3 +1,8 @@
+---
+tags:
+  - java
+  - general-java-questions
+---
 # General Java Questions
 ### Core Java Features
 - Object oriented

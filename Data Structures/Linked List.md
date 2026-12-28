@@ -1,3 +1,9 @@
+---
+tags:
+  - data-structures
+  - dsa
+  - linked-list
+---
 # Linked-Lists
 Prefer a Linked List over an [[Array]] when:
 - You require very fast insertions or deletions

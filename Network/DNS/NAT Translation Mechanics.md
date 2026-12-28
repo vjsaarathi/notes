@@ -4,6 +4,9 @@ tags:
   - network-address-translation
   - routing
   - port-mapping
+  - networking
+  - dns
+  - nat-translation-mechanics
 ---
 ## Core Problem
 Private IP addresses (192.168.x.x, 10.x.x.x) not routable on internet. Multiple devices behind single public IP need unique identification.

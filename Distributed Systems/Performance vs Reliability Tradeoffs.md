@@ -8,6 +8,7 @@ tags:
   - hdfs
   - engineering
   - scalability
+  - performance-vs-reliability-tradeoffs
 ---
 
 ## The Fundamental Tension

@@ -6,6 +6,9 @@ tags:
   - partitioning
   - materialized-views
   - denormalization
+  - distributed-systems
+  - clickhouse-case-study
+  - schema-design-patterns
 ---
 
 ## Schema Design Philosophy

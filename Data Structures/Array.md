@@ -1,3 +1,9 @@
+---
+tags:
+  - data-structures
+  - dsa
+  - array
+---
 # Arrays
 Prefer an Array over a [[Linked List]] when:
 - You frequently need to access to data at random positions

@@ -1,3 +1,9 @@
+---
+tags:
+  - data-structures
+  - dsa
+  - queue
+---
 # Queues
 These support two operations, `enqueue` and `dequeue`.
 

@@ -1,3 +1,8 @@
+---
+tags:
+  - computer-science
+  - character-sets
+---
 # ASCII
 128 characters, one byte per character.
 

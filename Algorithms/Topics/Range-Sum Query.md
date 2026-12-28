@@ -2,6 +2,10 @@
 tags:
   - algorithm
   - arrays
+  - algorithms
+  - dsa
+  - topics
+  - range-sum-query
 ---
 
 # Range-Sum Query

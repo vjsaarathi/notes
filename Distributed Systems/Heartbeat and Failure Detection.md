@@ -7,6 +7,7 @@ tags:
   - hdfs
   - reliability
   - network
+  - heartbeat-and-failure-detection
 ---
 
 ## The Fundamental Problem

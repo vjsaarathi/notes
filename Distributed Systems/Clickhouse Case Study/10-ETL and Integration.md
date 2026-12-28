@@ -7,6 +7,9 @@ tags:
   - postgresql-migration
   - streaming-data
   - batch-processing
+  - distributed-systems
+  - clickhouse-case-study
+  - etl-and-integration
 ---
 
 ## ETL Philosophy for ClickHouse

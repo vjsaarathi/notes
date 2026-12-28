@@ -5,6 +5,8 @@ tags:
   - tcp
   - transport-layer
   - protocol-selection
+  - networking
+  - dns-transport-protocols
 ---
 
 ## Primary Transport: UDP

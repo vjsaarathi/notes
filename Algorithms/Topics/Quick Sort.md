@@ -1,6 +1,10 @@
 ---
 tags:
   - algorithm
+  - algorithms
+  - dsa
+  - topics
+  - quick-sort
 ---
 
 # Quick Sort

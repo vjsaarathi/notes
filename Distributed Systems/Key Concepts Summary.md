@@ -7,6 +7,7 @@ tags:
   - review
   - study-guide
   - quick-reference
+  - key-concepts-summary
 ---
 
 ## Core Distributed Systems Problems & Solutions

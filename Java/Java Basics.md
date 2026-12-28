@@ -1,3 +1,8 @@
+---
+tags:
+  - java
+  - java-basics
+---
 # Java Basics
 Reminders because my Java is rusty.
 

@@ -1,3 +1,9 @@
+---
+tags:
+  - interview
+  - behavioral-skills
+  - behavioural-interview-notes
+---
 # Behavioural Interview Notes
 Best resource that I've found is [this YouTube video](https://www.youtube.com/watch?v=PJKYqLP6MRE).
 

@@ -3,6 +3,8 @@ tags:
   - design-pattern
   - oo-programming
   - java
+  - structural
+  - adapter-pattern
 ---
 # Adapter Pattern
 
@@ -454,3 +456,4 @@ Think of it as a translator sitting between two parties that speak different lan
 - [[Decorator Pattern]]
 - [[Proxy Pattern]]
 - [[Bridge Pattern]]
+**Repository example:** [adapter](https://github.com/iluwatar/java-design-patterns/tree/master/adapter).

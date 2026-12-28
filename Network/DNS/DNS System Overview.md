@@ -4,6 +4,7 @@ tags:
   - networking
   - name-resolution
   - internet-infrastructure
+  - dns-system-overview
 ---
 ## Core Function
 Domain Name System translates human-readable domain names to IP addresses that computers use for communication.

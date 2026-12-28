@@ -6,6 +6,9 @@ tags:
   - aggregation-functions
   - window-functions
   - data-types
+  - distributed-systems
+  - clickhouse-case-study
+  - clickhouse-sql-reference
 ---
 
 ## SQL Dialect Philosophy

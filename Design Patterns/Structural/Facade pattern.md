@@ -3,6 +3,8 @@ tags:
   - design-pattern
   - oo-programming
   - java
+  - structural
+  - facade-pattern
 ---
 # Facade Pattern
 
@@ -376,3 +378,4 @@ You probably need a Facade when:
 - [[Mediator Pattern]]
 - [[Abstract Factory Pattern]]
 - [[Proxy Pattern]]
+**Repository example:** [facade](https://github.com/iluwatar/java-design-patterns/tree/master/facade).

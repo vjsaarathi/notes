@@ -7,6 +7,7 @@ tags:
   - fundamentals
   - big-data
   - storage
+  - introduction-to-distributed-file-systems
 ---
 
 ## What is a Distributed File System?

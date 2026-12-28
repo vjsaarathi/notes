@@ -1,3 +1,8 @@
+---
+tags:
+  - kotlin
+  - general-things-to-remember
+---
 # Decrementing
 
 Don't forget that you can traverse an array backwards:

@@ -1,3 +1,10 @@
+---
+tags:
+  - data-structures
+  - dsa
+  - trees
+  - binary-heap
+---
 # Binary Heap
 A binary heap is a special type of [[Binary Search Tree]] where we can find the smallest (min-heap) or highest (max-heap) value instantly - it's the root node.
 

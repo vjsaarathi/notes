@@ -1,3 +1,8 @@
+---
+tags:
+  - notes
+  - intro
+---
 Study plan based on https://github.com/jwasham/coding-interview-university
 Good resource here https://hackernoon.com/how-to-prepare-yourself-for-data-structures-and-algorithms-interviews-at-faang-mm23316l
 

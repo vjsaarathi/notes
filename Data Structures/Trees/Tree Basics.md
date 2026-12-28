@@ -1,3 +1,10 @@
+---
+tags:
+  - data-structures
+  - dsa
+  - trees
+  - tree-basics
+---
 # Trees
 
 Like a [[Linked List]], Tree data structures don't require items in contiguous memory.

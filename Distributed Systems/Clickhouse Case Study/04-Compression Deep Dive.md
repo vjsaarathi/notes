@@ -5,6 +5,9 @@ tags:
   - delta-codec
   - gorilla-codec
   - performance-optimization
+  - distributed-systems
+  - clickhouse-case-study
+  - compression-deep-dive
 ---
 
 ## Why Compression Matters So Much
